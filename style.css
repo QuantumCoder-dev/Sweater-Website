@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Bungee+Spice&family=Dancing+Script:wght@400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Alice', serif;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+#main{
+    height: 100vh;
+    width: 100%;
+    background-color: #fff;
+}
+#nav{
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+}
+.nav-left , .nav-right{
+    display: flex;
+    gap: 30px;
+}
+.nav-left a, .nav-right a{
+    color: #0f0e0e;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.nav-left a:hover, .nav-right a:hover{
+    color: chocolate;
+}
+#logo{
+    position: absolute;
+    left: 50%;
+    font-size: 30px;
+    font-weight: 600;
+    transform: translateX(-50%);
+    color: #0c0c0c;
+    letter-spacing: 2px;
+    }
+
+#main h1{
+    color: #0c0c0c;
+    font-size: 250px;
+    font-weight: 300;
+    padding-left: 300px;
+    margin-top: 10px;
+
+}
+.image{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-40%);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.image img{
+    width:250px;
+    height:300px;
+    border-radius: 55px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    object-fit: cover;
+}
+.img1{
+    transform: translate(60%,40%);
+    margin-right: 140px;
+
+}
+.img2{
+    transform: translate(0px,-20px);
+    opacity: 0.6;
+}
+.img3{
+    transform: translate(-60%,40%);
+    margin-left: 150px;
+}
+
+#bottom-left{
+    position: relative;
+    left: 30px;
+    color: #111010;
+    font-size: 20px;
+    margin-top: 20px;
+}
+#bottom-left h3{
+    font-size: 30px;
+}
+#bottom-left p{
+    font-size: 20px;
+    width: 300px;
+}
+#bottom-left h2{
+    font-size: 25px;
+    margin-top: 60px;
+}
+.bottom-bar{
+    margin-top: 60px;
+    font-size: 40px;
+    color: #131212;
+    font-style: italic;
+}
+.bottom-right{
+    position: absolute;
+    right: 60px;
+    bottom: 20px;
+    color: #121212;
+    font-size: 18px;
+    text-decoration: underline;
+}
+.bottom-right:hover{
+    color: chocolate;
+    cursor: pointer;
+}
